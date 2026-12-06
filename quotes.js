@@ -1,0 +1,6 @@
+
+export const quotes =[
+    "Você não tem uma alma. Você é uma alma. Você tem um corpo.", 
+    "A humildade não é pensar menos de si mesmo, é pensar menos em si mesmo.", 
+    "Educação sem valores, por mais útil que seja, parece apenas fazer do homem um demônio mais inteligente.", "Acredito no Cristianismo como acredito que o Sol nasceu: não apenas porque o vejo, mas porque por meio dele eu vejo tudo o resto.", "Deus sussurra em nossos prazeres, fala em nossa consciência, mas grita em nossas dores; é o Seu megafone para despertar um mundo surdo.", "Se eu encontrar em mim um desejo que nenhuma experiência neste mundo possa satisfazer, a explicação mais provável é que fui feito para outro mundo.", "A amizade nasce no momento em que uma pessoa diz para outra: 'O quê! Você também? Pensei que eu fosse o único!","Amar é ser vulnerável. Ame qualquer coisa e seu coração certamente será apertado e possivelmente quebrado.", "Você nunca é velho demais para estabelecer outro objetivo ou sonhar um novo sonho.", "Um dia você será velho o suficiente para começar a ler contos de fadas novamente." 
+];
